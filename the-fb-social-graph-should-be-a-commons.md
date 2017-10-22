@@ -20,5 +20,5 @@ b) go futuristic: the social graph is truely decentralized and on the block chai
 
 * Privacy issues. FB  does a clever thing with privacy: your data in the social graph arre not  private, but instead are disclosed in part or in total by different parties (you yourself can download and see all you posted, direct messages can be seen by the reciever, a selection of your posts can be seen by yr friends, by advertisers get access to aggregated data, the NSA (and of course by FB employees themselves) have, presumably, access to the complete data set. FB - the private for-profit company - is responsible for protecting your data in this complex system. This should be replaced by a system that passes control to the users themselves about who can see your data. And it can. Recent advances in cryptography, blabal, provide some refs.
 
-
+* What is in the social graph, what is private, etc
 
