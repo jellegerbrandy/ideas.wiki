@@ -4,7 +4,7 @@
 
 * Not without precedent: competition law provides tools to act against monopolies/oligopolies. But this is a new type of animal. How to break up facebook; is it even possible? 
 
-* Proposal: distinguish infrastructure from the use of this infrastructure. The infrastructure here is the "social graph" - the set of links between people, their likes. FB provides one particular interface to this social graph for its end users (and diffferent interfaces for other customers, such as advertisers or the NSA).
+* Proposal: distinguish infrastructure from the use of this infrastructure. The infrastructure here would the [Social Graph](https://en.wikipedia.org/wiki/Social_graph)" - the set of links between people, their likes. FB provides one particular interface to this social graph for its end users (and diffferent interfaces for other customers, such as advertisers or the NSA).
 
 * _the social graph should be a commons_
 
